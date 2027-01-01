@@ -1,0 +1,1 @@
+const http=require("http");const PORT=process.env.SERVER_PORT||3308;http.createServer((q,s)=>{s.writeHead(200,{"Content-Type":"application/json"});s.end(JSON.stringify({status:"ok",service:"ALRECT-Server",by:"AlrectTheCrack",time:new Date().toISOString()}))}).listen(PORT,()=>console.log("ALRECT-Server up on",PORT));
